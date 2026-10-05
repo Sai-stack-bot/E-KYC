@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs and generated artifacts
+logs/*
+data/02_intermediate_data/*
+
+# Private / sample identity data
+data/01_raw_data/*
+data/faces/*
+
+# Large/generated notebook exports
+*.html
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS ekyc;
+USE ekyc;
+
+CREATE TABLE IF NOT EXISTS users (
+    id VARCHAR(255) NOT NULL PRIMARY KEY,
+    create_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    name VARCHAR(255),
+    father_name VARCHAR(255),
+    dob DATE,
+    id_type VARCHAR(50) NOT NULL,
+    embedding LONGTEXT
+);
